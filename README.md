@@ -1,5 +1,6 @@
 # jenkins-demo-app-01
 
+## 3.1 Create a Sample Application in Cloud9 terminal:
 
 ```
 mkdir ~/environment/demoapp && cd ~/environment/demoapp
@@ -23,6 +24,8 @@ EOF
 
 ```
 
+
+## 4.2 Use the following Pipeline script:
 
 ```
 pipeline {
